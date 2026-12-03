@@ -2225,6 +2225,87 @@
       "ta": "சேர்வது 3, 5, 7 ⇒ அடுத்து 9: 17 + 9 = 26. (n² + 1.)",
       "en": "The additions are 3, 5, 7 ⇒ next 9: 17 + 9 = 26. (n² + 1.)"
      }
+    },
+    {
+     "id": "d039-daily-p031",
+     "subject": "apt",
+     "q": {
+      "ta": "ஒரு கடிகாரம் 12:35 காட்டுகிறது. செங்குத்துக் கண்ணாடியில் அதன் பிம்பம் காட்டும் நேரம்",
+      "en": "A clock shows 12:35. The time shown by its image in a vertical mirror is"
+     },
+     "o": [
+      {
+       "ta": "11:25"
+      },
+      {
+       "ta": "12:25"
+      },
+      {
+       "ta": "11:35"
+      },
+      {
+       "ta": "10:25"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "12 மணிக்குப் பிந்திய நேரத்தை 23:60-இலிருந்து கழி: 23:60 − 12:35 = 11:25. சரிபார்: 12:35 + 11:25 = 24:00 = 12 மணி மீண்டும்.",
+      "en": "For times after 12, subtract from 23:60: 23:60 − 12:35 = 11:25. Check: 12:35 + 11:25 = 24:00, twelve hours on."
+     }
+    },
+    {
+     "id": "d039-daily-p032",
+     "subject": "apt",
+     "q": {
+      "ta": "ACE : BDF :: GIK : ?",
+      "en": "ACE : BDF :: GIK : ?"
+     },
+     "o": [
+      {
+       "ta": "HIJ"
+      },
+      {
+       "ta": "HJL"
+      },
+      {
+       "ta": "IKM"
+      },
+      {
+       "ta": "HJK"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "ஒவ்வோர் எழுத்தும் ஒரு இடம் முன்னேறுகிறது: A→B, C→D, E→F. அதுபோல G→H, I→J, K→L ⇒ HJL.",
+      "en": "Each letter moves one place on: A→B, C→D, E→F. So G→H, I→J, K→L ⇒ HJL."
+     }
+    },
+    {
+     "id": "d039-daily-p033",
+     "subject": "apt",
+     "q": {
+      "ta": "செங்குத்துக் கண்ணாடியில் மாறாமல் தோன்றும் சொல் எது?",
+      "en": "Which word looks unchanged in a vertical mirror?"
+     },
+     "o": [
+      {
+       "ta": "NOON"
+      },
+      {
+       "ta": "BOB"
+      },
+      {
+       "ta": "MOM"
+      },
+      {
+       "ta": "DAD"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "M, O இரண்டும் செங்குத்துக் கோட்டில் சமச்சீர் (A H I M O T U V W X Y); MOM இருபுறமும் ஒன்றாகப் படிக்கப்படுகிறது. N, B, D சமச்சீர் அல்ல.",
+      "en": "M and O are symmetric about a vertical line (A H I M O T U V W X Y), and MOM reads the same both ways. N, B and D are not symmetric."
+     }
     }
    ]
   }

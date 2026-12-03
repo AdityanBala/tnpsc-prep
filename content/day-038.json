@@ -2353,6 +2353,99 @@
       "ta": "நான்கும் சரி (நாள் 38). ஒவ்வொன்றையும் தனியே சோதி; 'நான்கும்' என்பதும் விடையாகலாம்.",
       "en": "All four are true (day 38). Check each one on its own; 'all four' can be the answer."
      }
+    },
+    {
+     "id": "d038-daily-p031",
+     "subject": "gs",
+     "q": {
+      "ta": "கல்வித் திட்டங்கள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) புதுமைப் பெண் திட்டம் 5 செப்டம்பர் 2022 அன்று சென்னையில் தொடங்கப்பட்டது.\n(ii) தமிழ்ப் புதல்வன் திட்டம் மதுரையில் தொடங்கப்பட்டது.\n(iii) நான் முதல்வன் திறன் மேம்பாட்டுத் திட்டம் 1 மார்ச் 2022 அன்று தொடங்கியது.\n(iv) இல்லம் தேடிக் கல்வி 27 அக்டோபர் 2021 அன்று விழுப்புரம் மாவட்டத்தில் தொடங்கியது.",
+      "en": "Which of these statements about education schemes are correct?\n(i) Pudhumai Penn was launched in Chennai on 5 September 2022.\n(ii) Tamil Pudhalvan was launched in Madurai.\n(iii) The Naan Mudhalvan skill development scheme began on 1 March 2022.\n(iv) Illam Thedi Kalvi began in Villupuram district on 27 October 2021."
+     },
+     "o": [
+      {
+       "ta": "(i), (iii), (iv) மட்டும்",
+       "en": "(i), (iii) and (iv) only"
+      },
+      {
+       "ta": "(i), (ii) மட்டும்",
+       "en": "(i) and (ii) only"
+      },
+      {
+       "ta": "(ii), (iii), (iv) மட்டும்",
+       "en": "(ii), (iii) and (iv) only"
+      },
+      {
+       "ta": "நான்கும்",
+       "en": "All four"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "(ii) மட்டும் தவறு: தமிழ்ப் புதல்வன் 9 ஆகஸ்ட் 2024 அன்று கோயம்புத்தூரில் தொடங்கப்பட்டது (நாள் 38).",
+      "en": "Only (ii) is false: Tamil Pudhalvan was launched in Coimbatore on 9 August 2024 (day 38)."
+     }
+    },
+    {
+     "id": "d038-daily-p032",
+     "subject": "gs",
+     "q": {
+      "ta": "கூற்று: மக்களைத் தேடி மருத்துவம் திட்டம் 2024-இல் ஐ.நா. UNIATF விருது பெற்றது.\nகாரணம்: இத்திட்டம் ஆகஸ்ட் 2021-இல் கிருஷ்ணகிரி மாவட்டம் சாமனப்பள்ளியில் தொடங்கப்பட்டது.",
+      "en": "Assertion: Makkalai Thedi Maruthuvam received the UN UNIATF award in 2024.\nReason: The scheme was launched at Samanapalli in Krishnagiri district in August 2021."
+     },
+     "o": [
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது",
+       "en": "Both are true and the reason explains the assertion"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை",
+       "en": "Both are true but the reason does not explain the assertion"
+      },
+      {
+       "ta": "கூற்று சரி, காரணம் தவறு",
+       "en": "The assertion is true, the reason is false"
+      },
+      {
+       "ta": "கூற்று தவறு, காரணம் சரி",
+       "en": "The assertion is false, the reason is true"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "இரண்டும் சரி. ஆனால் எங்கே, எப்போது தொடங்கியது என்பது விருது பெற்றதற்குக் காரணம் அல்ல ⇒ விளக்கவில்லை (நாள் 38).",
+      "en": "Both are true, but where and when it began is not why it won the award ⇒ does not explain (day 38)."
+     }
+    },
+    {
+     "id": "d038-daily-p033",
+     "subject": "gs",
+     "q": {
+      "ta": "சுகாதாரத் திட்டங்கள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) 108 அவசர ஊர்தி சேவை 2008-இல் தொடங்கியது.\n(ii) முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் 11 ஜனவரி 2012 அன்று தொடங்கியது.\n(iii) மக்களைத் தேடி மருத்துவம் கிருஷ்ணகிரி மாவட்டத்தில் தொடங்கப்பட்டது.\n(iv) டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு உதவித் தொகை இப்போது ₹18,000.",
+      "en": "Which of these statements about health schemes are correct?\n(i) The 108 ambulance service began in 2008.\n(ii) The Chief Minister's Comprehensive Health Insurance Scheme began on 11 January 2012.\n(iii) Makkalai Thedi Maruthuvam was launched in Krishnagiri district.\n(iv) The Dr Muthulakshmi Reddy maternity benefit is now ₹18,000."
+     },
+     "o": [
+      {
+       "ta": "(i), (ii) மட்டும்",
+       "en": "(i) and (ii) only"
+      },
+      {
+       "ta": "(ii), (iii) மட்டும்",
+       "en": "(ii) and (iii) only"
+      },
+      {
+       "ta": "(i), (iii), (iv) மட்டும்",
+       "en": "(i), (iii) and (iv) only"
+      },
+      {
+       "ta": "நான்கும்",
+       "en": "All four"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "நான்கும் சரி (நாள் 38). ஒவ்வொன்றையும் தனியே சோதி; தவறு இல்லையென்றால் 'நான்கும்'.",
+      "en": "All four are true (day 38). Test each one; if none is false, the answer is 'all four'."
+     }
     }
    ]
   }

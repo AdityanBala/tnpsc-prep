@@ -2139,6 +2139,99 @@
       "ta": "15² = 225; நான்கு தசம இடங்கள் ⇒ வர்க்கமூலத்தில் இரண்டு ⇒ 0.15. சரிபார்: 0.15 × 0.15 = 0.0225.",
       "en": "15² = 225; four decimal places ⇒ two in the root ⇒ 0.15. Check: 0.15 × 0.15 = 0.0225."
      }
+    },
+    {
+     "id": "d043-daily-p026",
+     "subject": "gs",
+     "q": {
+      "ta": "பௌத்த மாநாடுகள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) முதல் மாநாடு இராஜகிருகத்தில், அஜாதசத்ருவின் ஆதரவில் நடந்தது.\n(ii) இரண்டாம் மாநாடு வைசாலியில், காலாசோகரின் ஆதரவில் நடந்தது.\n(iii) மூன்றாம் மாநாடு பாடலிபுத்திரத்தில், கனிஷ்கரின் ஆதரவில் நடந்தது.\n(iv) நான்காம் மாநாட்டில் பௌத்தம் ஹீனயானம், மகாயானம் எனப் பிரிந்தது.",
+      "en": "Which of these statements about the Buddhist councils are correct?\n(i) The first council was held at Rajagriha under Ajatashatru.\n(ii) The second council was held at Vaishali under Kalashoka.\n(iii) The third council was held at Pataliputra under Kanishka.\n(iv) At the fourth council Buddhism split into Hinayana and Mahayana."
+     },
+     "o": [
+      {
+       "ta": "(i), (ii) மட்டும்",
+       "en": "(i) and (ii) only"
+      },
+      {
+       "ta": "(i), (ii), (iv) மட்டும்",
+       "en": "(i), (ii) and (iv) only"
+      },
+      {
+       "ta": "(ii), (iii), (iv) மட்டும்",
+       "en": "(ii), (iii) and (iv) only"
+      },
+      {
+       "ta": "நான்கும்",
+       "en": "All four"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "(iii) மட்டும் தவறு: மூன்றாம் மாநாட்டை ஆதரித்தவர் அசோகர்; கனிஷ்கர் நான்காம் மாநாட்டை (காஷ்மீர்) ஆதரித்தார்.",
+      "en": "Only (iii) is false: the third council was held under Ashoka; Kanishka was the patron of the fourth (Kashmir)."
+     }
+    },
+    {
+     "id": "d043-daily-p027",
+     "subject": "gs",
+     "q": {
+      "ta": "கூற்று: மகாவீரர் 'ஜினர்' என அழைக்கப்பட்டார்.\nகாரணம்: 42-ஆம் வயதில் அவர் கைவல்யம் (முழு ஞானம்) அடைந்தார்.",
+      "en": "Assertion: Mahavira came to be called a 'Jina'.\nReason: At the age of 42 he attained kaivalya (perfect knowledge)."
+     },
+     "o": [
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை",
+       "en": "Both are true but the reason does not explain the assertion"
+      },
+      {
+       "ta": "கூற்று சரி, காரணம் தவறு",
+       "en": "The assertion is true, the reason is false"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது",
+       "en": "Both are true and the reason explains the assertion"
+      },
+      {
+       "ta": "கூற்று தவறு, காரணம் சரி",
+       "en": "The assertion is false, the reason is true"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது: கைவல்யம் அடைந்ததால்தான் அவர் ஜினர் (வென்றவர்) ஆனார் (நாள் 43).",
+      "en": "Both are true and the reason explains: he became a Jina (conqueror) by attaining kaivalya (day 43)."
+     }
+    },
+    {
+     "id": "d043-daily-p028",
+     "subject": "gs",
+     "q": {
+      "ta": "சித்தன்னவாசல் சமணக் குகை ஓவியங்கள் உள்ள மாவட்டம்",
+      "en": "The Jain cave paintings of Sittanavasal are in"
+     },
+     "o": [
+      {
+       "ta": "மதுரை",
+       "en": "Madurai district"
+      },
+      {
+       "ta": "தஞ்சாவூர்",
+       "en": "Thanjavur district"
+      },
+      {
+       "ta": "காஞ்சிபுரம்",
+       "en": "Kanchipuram district"
+      },
+      {
+       "ta": "புதுக்கோட்டை",
+       "en": "Pudukkottai district"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "சித்தன்னவாசல் – புதுக்கோட்டை மாவட்டம். மதுரை – வஜ்ரநந்தி நிறுவிய திராவிட சங்கம் (நாள் 43).",
+      "en": "Sittanavasal – Pudukkottai district. Madurai – the Dravida Sangha founded by Vajranandi (day 43)."
+     }
     }
    ]
   }
