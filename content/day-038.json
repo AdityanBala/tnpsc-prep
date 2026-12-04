@@ -2446,6 +2446,99 @@
       "ta": "நான்கும் சரி (நாள் 38). ஒவ்வொன்றையும் தனியே சோதி; தவறு இல்லையென்றால் 'நான்கும்'.",
       "en": "All four are true (day 38). Test each one; if none is false, the answer is 'all four'."
      }
+    },
+    {
+     "id": "d038-daily-p034",
+     "subject": "gs",
+     "q": {
+      "ta": "தமிழ்நாட்டுத் திட்டங்கள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) முதலமைச்சரின் காலை உணவுத் திட்டம் 15 செப்டம்பர் 2022 அன்று மதுரையில் தொடங்கியது.\n(ii) கலைஞர் மகளிர் உரிமைத் தொகைத் திட்டம் சென்னையில் தொடங்கப்பட்டது.\n(iii) விடியல் பயணம் – நகரப் பேருந்துகளில் மகளிருக்கு இலவசப் பயணம் – 8 மே 2021 முதல் நடைமுறையில் உள்ளது.\n(iv) இல்லம் தேடிக் கல்வி மதுரை மாவட்டத்தில் தொடங்கியது.",
+      "en": "Which of these statements about Tamil Nadu schemes are correct?\n(i) The Chief Minister's Breakfast Scheme was launched in Madurai on 15 September 2022.\n(ii) The Kalaignar Magalir Urimai Thogai scheme was launched in Chennai.\n(iii) Vidiyal Payanam – free travel for women in town buses – has been in force since 8 May 2021.\n(iv) Illam Thedi Kalvi was launched in Madurai district."
+     },
+     "o": [
+      {
+       "ta": "(i), (iii) மட்டும்",
+       "en": "(i) and (iii) only"
+      },
+      {
+       "ta": "(i), (ii), (iii) மட்டும்",
+       "en": "(i), (ii) and (iii) only"
+      },
+      {
+       "ta": "நான்கும்",
+       "en": "All four"
+      },
+      {
+       "ta": "(iii), (iv) மட்டும்",
+       "en": "(iii) and (iv) only"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "(ii), (iv) தவறு: மகளிர் உரிமைத் தொகை காஞ்சிபுரத்தில் (15 செப்டம்பர் 2023); இல்லம் தேடிக் கல்வி விழுப்புரம் மாவட்டத்தில் (27 அக்டோபர் 2021).",
+      "en": "(ii) and (iv) are false: Magalir Urimai Thogai was launched in Kanchipuram (15 September 2023); Illam Thedi Kalvi in Villupuram district (27 October 2021)."
+     }
+    },
+    {
+     "id": "d038-daily-p035",
+     "subject": "gs",
+     "q": {
+      "ta": "கூற்று: இல்லம் தேடிக் கல்வித் திட்டம் 2021-இல் தொடங்கப்பட்டது.\nகாரணம்: கொரோனாவால் மாணவர்களுக்கு ஏற்பட்ட கற்றல் இழப்பைச் சரிசெய்ய இத்திட்டம் கொண்டுவரப்பட்டது.",
+      "en": "Assertion: The Illam Thedi Kalvi scheme was launched in 2021.\nReason: The scheme was brought in to make up the learning loss students suffered because of Covid."
+     },
+     "o": [
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை",
+       "en": "Both are true but the reason does not explain the assertion"
+      },
+      {
+       "ta": "கூற்று சரி, காரணம் தவறு",
+       "en": "The assertion is true, the reason is false"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது",
+       "en": "Both are true and the reason explains the assertion"
+      },
+      {
+       "ta": "கூற்று தவறு, காரணம் சரி",
+       "en": "The assertion is false, the reason is true"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "இரண்டும் சரி; கொரோனா காலக் கற்றல் இழப்பைச் சரிசெய்யவே 2021-இல் தொடங்கப்பட்டது ⇒ காரணம் கூற்றை விளக்குகிறது.",
+      "en": "Both are true, and it was launched in 2021 precisely to make up the Covid learning loss ⇒ the reason explains the assertion."
+     }
+    },
+    {
+     "id": "d038-daily-p036",
+     "subject": "gs",
+     "q": {
+      "ta": "கலைஞர் மகளிர் உரிமைத் தொகைத் திட்டம் தொடங்கப்பட்ட இடம்",
+      "en": "Where was the Kalaignar Magalir Urimai Thogai scheme launched?"
+     },
+     "o": [
+      {
+       "ta": "சென்னை",
+       "en": "Chennai"
+      },
+      {
+       "ta": "மதுரை",
+       "en": "Madurai"
+      },
+      {
+       "ta": "காஞ்சிபுரம்",
+       "en": "Kanchipuram"
+      },
+      {
+       "ta": "கோயம்புத்தூர்",
+       "en": "Coimbatore"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "காஞ்சிபுரம், 15 செப்டம்பர் 2023 (அண்ணா பிறந்த நாள்); குடும்பத் தலைவியருக்கு மாதம் ₹1,000.",
+      "en": "Kanchipuram, on 15 September 2023 (Anna's birthday); ₹1,000 a month for women heads of families."
+     }
     }
    ]
   }
