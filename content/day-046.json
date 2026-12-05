@@ -1873,6 +1873,91 @@
       "ta": "√(16² + 12²) = √400 = 20.",
       "en": "√(16² + 12²) = √400 = 20."
      }
+    },
+    {
+     "id": "d046-daily-p016",
+     "subject": "gs",
+     "q": {
+      "ta": "காலவரிசைப்படுத்துக.\n1. டச்சுக் கிழக்கிந்தியக் கம்பெனி தொடக்கம்\n2. ஆங்கிலக் கிழக்கிந்தியக் கம்பெனிக்குப் பட்டயம்\n3. பிரெஞ்சுக் கிழக்கிந்தியக் கம்பெனி தொடக்கம்\n4. டேனியர் தரங்கம்பாடியில் குடியேறுதல்",
+      "en": "Arrange in chronological order.\n1. Formation of the Dutch East India Company\n2. Charter to the English East India Company\n3. Formation of the French East India Company\n4. Danish settlement at Tranquebar"
+     },
+     "o": [
+      {
+       "ta": "1, 2, 4, 3"
+      },
+      {
+       "ta": "2, 1, 4, 3"
+      },
+      {
+       "ta": "2, 4, 1, 3"
+      },
+      {
+       "ta": "1, 2, 3, 4"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "ஆங்கிலப் பட்டயம் 1600 → டச்சு 1602 → டேனியர் தரங்கம்பாடி 1620 → பிரெஞ்சு 1664.",
+      "en": "English charter 1600 → Dutch 1602 → Danes at Tranquebar 1620 → French 1664."
+     }
+    },
+    {
+     "id": "d046-daily-p017",
+     "subject": "gs",
+     "q": {
+      "ta": "ஐரோப்பியரையும் அவர்களின் குடியிருப்புகளையும் பொருத்துக.\n(a) டச்சுக்காரர்\n(b) டேனியர்\n(c) பிரெஞ்சுக்காரர்\n(d) போர்த்துகீசியர்\n1. கோவா\n2. புதுச்சேரி\n3. தரங்கம்பாடி\n4. பழவேற்காடு",
+      "en": "Match the Europeans with their settlements.\n(a) Dutch\n(b) Danes\n(c) French\n(d) Portuguese\n1. Goa\n2. Pondicherry\n3. Tranquebar\n4. Pulicat"
+     },
+     "o": [
+      {
+       "ta": "(a) 3, (b) 4, (c) 2, (d) 1"
+      },
+      {
+       "ta": "(a) 4, (b) 2, (c) 3, (d) 1"
+      },
+      {
+       "ta": "(a) 4, (b) 3, (c) 2, (d) 1"
+      },
+      {
+       "ta": "(a) 4, (b) 3, (c) 1, (d) 2"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "டச்சு – பழவேற்காடு (1602-க்குப் பின்); டேனியர் – தரங்கம்பாடி (1620); பிரெஞ்சு – புதுச்சேரி (1674); போர்த்துகீசியர் – கோவா (1510, அல்புகர்க்).",
+      "en": "Dutch – Pulicat (after 1602); Danes – Tranquebar (1620); French – Pondicherry (1674); Portuguese – Goa (1510, Albuquerque)."
+     }
+    },
+    {
+     "id": "d046-daily-p018",
+     "subject": "gs",
+     "q": {
+      "ta": "கூற்று: ஆங்கிலேயர் 1613-இல் சூரத்தில் வணிகக் குடியிருப்பை அமைத்தனர்.\nகாரணம்: முகலாயப் பேரரசர் ஜஹாங்கீர் அதற்கு அனுமதி வழங்கினார்.",
+      "en": "Assertion: The English set up a trading settlement at Surat in 1613.\nReason: The Mughal emperor Jahangir gave them permission for it."
+     },
+     "o": [
+      {
+       "ta": "கூற்று சரி, காரணம் தவறு",
+       "en": "The assertion is true, the reason is false"
+      },
+      {
+       "ta": "கூற்று தவறு, காரணம் சரி",
+       "en": "The assertion is false, the reason is true"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை",
+       "en": "Both are true but the reason does not explain the assertion"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது",
+       "en": "Both are true and the reason explains the assertion"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "இரண்டும் சரி (நாள் 46 அட்டவணை); ஜஹாங்கீரின் அனுமதியால்தான் சூரத்தில் குடியிருப்பு அமைந்தது ⇒ விளக்குகிறது.",
+      "en": "Both are true (day 46 table); the settlement at Surat was possible because Jahangir permitted it ⇒ the reason explains."
+     }
     }
    ]
   }
