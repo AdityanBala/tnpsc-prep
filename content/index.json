@@ -504,6 +504,14 @@
     "ta": "முழுத் தேர்வு 5: 200 வினாக்கள்",
     "en": "Full test 5: 200 questions"
    }
+  },
+  {
+   "n": 64,
+   "file": "day-064.json",
+   "title": {
+    "ta": "பலவீனமான அலகுகள்: தமிழ் · பொது அறிவு · திறனறிவு",
+    "en": "Weak units: Tamil · General Studies · Aptitude"
+   }
   }
  ]
 }
