@@ -1861,6 +1861,247 @@
       "ta": "C – A, B இருவரின் தாய்; D – C-இன் தந்தை ⇒ A, D-இன் மகளின் மகள் = பேத்தி.",
       "en": "C is the mother of A and B; D is C's father ⇒ A is D's daughter's daughter = granddaughter."
      }
+    },
+    {
+     "id": "d048-daily-p016",
+     "subject": "tamil",
+     "q": {
+      "ta": "'ஏலம்' என்பதற்கு இணையான ஆங்கிலச் சொல்"
+     },
+     "o": [
+      {
+       "ta": "Auction"
+      },
+      {
+       "ta": "Quotation"
+      },
+      {
+       "ta": "Agreement"
+      },
+      {
+       "ta": "Tender"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "ஏலம் – Auction; ஒப்பந்தப்புள்ளி – Tender; விலைப்புள்ளி – Quotation; ஒப்பந்தம் – Agreement."
+     }
+    },
+    {
+     "id": "d048-daily-p017",
+     "subject": "tamil",
+     "q": {
+      "ta": "அலுவலர்களின் பதவிப் பெயர்களைப் பொருத்துக.\n(a) District Collector\n(b) Revenue Divisional Officer\n(c) Village Administrative Officer\n(d) Director\n1. வருவாய்க் கோட்டாட்சியர்\n2. இயக்குநர்\n3. மாவட்ட ஆட்சியர்\n4. கிராம நிர்வாக அலுவலர்"
+     },
+     "o": [
+      {
+       "ta": "(a) 2, (b) 1, (c) 4, (d) 3"
+      },
+      {
+       "ta": "(a) 3, (b) 1, (c) 4, (d) 2"
+      },
+      {
+       "ta": "(a) 3, (b) 4, (c) 1, (d) 2"
+      },
+      {
+       "ta": "(a) 1, (b) 3, (c) 4, (d) 2"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "மாவட்டம் – ஆட்சியர்; வருவாய்க் கோட்டம் – கோட்டாட்சியர்; கிராமம் – நிர்வாக அலுவலர்; Director – இயக்குநர்."
+     }
+    },
+    {
+     "id": "d048-daily-p018",
+     "subject": "tamil",
+     "q": {
+      "ta": "கூற்று: 'Agenda' என்பதற்கு இணையான தமிழ்ச்சொல் 'வரைவு'.\nகாரணம்: 'Draft' என்பதற்கு இணையான தமிழ்ச்சொல் 'வரைவு'."
+     },
+     "o": [
+      {
+       "ta": "கூற்று சரி, காரணம் தவறு"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி"
+      },
+      {
+       "ta": "கூற்று தவறு, காரணம் சரி"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் தவறு"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "Draft – வரைவு; Agenda – நிகழ்ச்சி நிரல். எனவே கூற்று தவறு, காரணம் சரி."
+     }
+    },
+    {
+     "id": "d048-daily-p019",
+     "subject": "tamil",
+     "q": {
+      "ta": "'The meeting is cancelled' என்பதன் சரியான தமிழாக்கம்"
+     },
+     "o": [
+      {
+       "ta": "கூட்டம் தொடங்கப்பட்டது"
+      },
+      {
+       "ta": "கூட்டம் ஒத்திவைக்கப்பட்டது"
+      },
+      {
+       "ta": "கூட்டம் நிறைவடைந்தது"
+      },
+      {
+       "ta": "கூட்டம் கைவிடப்பட்டது"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "cancelled – கைவிடப்பட்டது (நடைபெறாது); postponed – ஒத்திவைக்கப்பட்டது (பின்னொரு நாளில் நடைபெறும்)."
+     }
+    },
+    {
+     "id": "d048-daily-p020",
+     "subject": "tamil",
+     "q": {
+      "ta": "அலுவலகச் சொற்களில் பிழையான இணை எது?"
+     },
+     "o": [
+      {
+       "ta": "Enclosure – ஒப்புகை"
+      },
+      {
+       "ta": "Petition – மனு"
+      },
+      {
+       "ta": "Grievance – குறை"
+      },
+      {
+       "ta": "Seal – முத்திரை"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "Enclosure – இணைப்பு; ஒப்புகை – Acknowledgement."
+     }
+    },
+    {
+     "id": "d048-daily-p021",
+     "subject": "gs",
+     "q": {
+      "ta": "கூற்று: 1932-இல் காந்தியடிகள் எரவாடா சிறையில் உண்ணாநோன்பு மேற்கொண்டார்.\nகாரணம்: ராம்சே மெக்டொனால்டின் வகுப்பு வாரித் தீர்வு ஒடுக்கப்பட்ட வகுப்பினருக்குத் தனித் தொகுதி வழங்கியது.",
+      "en": "Assertion: In 1932 Gandhi undertook a fast in Yerwada jail.\nReason: Ramsay MacDonald's Communal Award gave separate electorates to the depressed classes."
+     },
+     "o": [
+      {
+       "ta": "கூற்று தவறு, காரணம் சரி",
+       "en": "The assertion is false, the reason is true"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது",
+       "en": "Both are true and the reason explains the assertion"
+      },
+      {
+       "ta": "கூற்று சரி, காரணம் தவறு",
+       "en": "The assertion is true, the reason is false"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை",
+       "en": "Both are true but the reason does not explain the assertion"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "தனித் தொகுதியை எதிர்த்தே உண்ணாநோன்பு ⇒ காரணம் விளக்குகிறது. அதன் முடிவு பூனா ஒப்பந்தம்.",
+      "en": "The fast was against the separate electorates ⇒ the reason explains it. It ended in the Poona Pact."
+     }
+    },
+    {
+     "id": "d048-daily-p022",
+     "subject": "gs",
+     "q": {
+      "ta": "1932 நிகழ்வுகள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) வகுப்பு வாரித் தீர்வை அறிவித்தவர் இர்வின் பிரபு.\n(ii) வகுப்பு வாரித் தீர்வு ஒடுக்கப்பட்ட வகுப்பினருக்குத் தனித் தொகுதி வழங்கியது.\n(iii) பூனா ஒப்பந்தம் பொதுத் தொகுதியில் ஒதுக்கீட்டு இடங்களை வழங்கியது.\n(iv) பூனா ஒப்பந்தம் 24 செப்டம்பர் 1932-இல் ஏற்பட்டது.",
+      "en": "Which of the statements about the events of 1932 are correct?\n(i) The Communal Award was announced by Lord Irwin.\n(ii) The Communal Award gave separate electorates to the depressed classes.\n(iii) The Poona Pact gave reserved seats in the general electorate.\n(iv) The Poona Pact was made on 24 September 1932."
+     },
+     "o": [
+      {
+       "ta": "நான்கும்",
+       "en": "All four"
+      },
+      {
+       "ta": "(iii), (iv) மட்டும்",
+       "en": "(iii), (iv) only"
+      },
+      {
+       "ta": "(ii), (iii), (iv) மட்டும்",
+       "en": "(ii), (iii), (iv) only"
+      },
+      {
+       "ta": "(i), (ii) மட்டும்",
+       "en": "(i), (ii) only"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "(i) தவறு: அறிவித்தவர் பிரிட்டிஷ் பிரதமர் ராம்சே மெக்டொனால்டு, 16 ஆகஸ்ட் 1932.",
+      "en": "(i) is false: it was announced by the British Prime Minister Ramsay MacDonald on 16 August 1932."
+     }
+    },
+    {
+     "id": "d048-daily-p023",
+     "subject": "gs",
+     "q": {
+      "ta": "காலவரிசைப்படுத்துக.\n1. வகுப்பு வாரித் தீர்வு\n2. சம்பாரண் சத்தியாகிரகம்\n3. தனிநபர் சத்தியாகிரகம்\n4. பர்தோலி சத்தியாகிரகம்",
+      "en": "Arrange in chronological order.\n1. Communal Award\n2. Champaran Satyagraha\n3. Individual Satyagraha\n4. Bardoli Satyagraha"
+     },
+     "o": [
+      {
+       "ta": "2, 1, 4, 3"
+      },
+      {
+       "ta": "2, 4, 3, 1"
+      },
+      {
+       "ta": "4, 2, 1, 3"
+      },
+      {
+       "ta": "2, 4, 1, 3"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "சம்பாரண் 1917 → பர்தோலி 1928 → வகுப்பு வாரித் தீர்வு 1932 → தனிநபர் சத்தியாகிரகம் 1940.",
+      "en": "Champaran 1917 → Bardoli 1928 → Communal Award 1932 → Individual Satyagraha 1940."
+     }
+    },
+    {
+     "id": "d048-daily-p024",
+     "subject": "apt",
+     "q": {
+      "ta": "ஒரு வரிசையில் A இடமிருந்து 11-ஆவது; B வலமிருந்து 15-ஆவது. இருவரும் இடம் மாறிய பின் A இடமிருந்து 20-ஆவது. வரிசையில் உள்ளவர்கள்",
+      "en": "In a row A is 11th from the left and B is 15th from the right. After they exchange places A is 20th from the left. The number of persons in the row is"
+     },
+     "o": [
+      {
+       "ta": "34"
+      },
+      {
+       "ta": "25"
+      },
+      {
+       "ta": "33"
+      },
+      {
+       "ta": "35"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "மாறிய பின் A இருப்பது B-இன் பழைய இடம்: இடமிருந்து 20, வலமிருந்து 15 ⇒ 20 + 15 − 1 = 34.",
+      "en": "A is now in B's old place: 20th from the left and 15th from the right ⇒ 20 + 15 − 1 = 34."
+     }
     }
    ]
   }

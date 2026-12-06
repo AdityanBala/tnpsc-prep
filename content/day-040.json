@@ -2121,6 +2121,153 @@
       "ta": "குடிமக்கள் சாசனம் 1991 → தகவல் தொழில்நுட்பச் சட்டம் 2000 → சேவோத்தம் 2006 → UMANG 2017.",
       "en": "Citizen's Charter 1991 → IT Act 2000 → Sevottam 2006 → UMANG 2017."
      }
+    },
+    {
+     "id": "d040-daily-p026",
+     "subject": "gs",
+     "q": {
+      "ta": "மின்னாளுகை முயற்சிகள் குறித்த கூற்றுகளில் சரியானவை எவை?\n(i) UMANG செயலி 2017-இல் தொடங்கப்பட்டது.\n(ii) தமிழ்நாடு மின்னாளுகை முகமை 2007-இல் அமைக்கப்பட்டது.\n(iii) டிஜிலாக்கர் 2015-இல் தொடங்கப்பட்டது.\n(iv) CPGRAMS இணையக் குறைதீர்ப்பு 2017-இல் தொடங்கப்பட்டது.",
+      "en": "Which of the statements about e-governance initiatives are correct?\n(i) The UMANG app was launched in 2017.\n(ii) The Tamil Nadu e-Governance Agency was set up in 2007.\n(iii) DigiLocker was launched in 2015.\n(iv) The online grievance system CPGRAMS was started in 2017."
+     },
+     "o": [
+      {
+       "ta": "(i), (ii), (iii) மட்டும்",
+       "en": "(i), (ii), (iii) only"
+      },
+      {
+       "ta": "(i), (iii) மட்டும்",
+       "en": "(i), (iii) only"
+      },
+      {
+       "ta": "நான்கும்",
+       "en": "All four"
+      },
+      {
+       "ta": "(ii), (iv) மட்டும்",
+       "en": "(ii), (iv) only"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "(iv) தவறு: CPGRAMS ஜூன் 2007.",
+      "en": "(iv) is false: CPGRAMS dates from June 2007."
+     }
+    },
+    {
+     "id": "d040-daily-p027",
+     "subject": "gs",
+     "q": {
+      "ta": "கூற்று: காவிரி டெல்டா தமிழ்நாட்டின் நெற்களஞ்சியம் எனப்படுகிறது.\nகாரணம்: காவிரியின் மேல் உள்ள மேட்டூர் அணை 1954-இல் கட்டி முடிக்கப்பட்டது.",
+      "en": "Assertion: The Cauvery delta is called the rice bowl of Tamil Nadu.\nReason: The Mettur Dam on the Cauvery was completed in 1954."
+     },
+     "o": [
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை",
+       "en": "Both are true but the reason does not explain the assertion"
+      },
+      {
+       "ta": "கூற்று சரி, காரணம் தவறு",
+       "en": "The assertion is true, the reason is false"
+      },
+      {
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது",
+       "en": "Both are true and the reason explains the assertion"
+      },
+      {
+       "ta": "கூற்று தவறு, காரணம் சரி",
+       "en": "The assertion is false, the reason is true"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "கூற்று சரி; காரணத்தில் ஆண்டு தவறு: மேட்டூர் அணை 1934.",
+      "en": "The assertion is true; the year in the reason is wrong: the Mettur Dam dates from 1934."
+     }
+    },
+    {
+     "id": "d040-daily-p028",
+     "subject": "gs",
+     "q": {
+      "ta": "இடங்களை அவற்றின் சிறப்போடு பொருத்துக.\n(a) முப்பந்தல்\n(b) நெய்வேலி\n(c) தூத்துக்குடி\n(d) எண்ணூர்\n1. உப்பு உற்பத்தி\n2. காமராஜர் துறைமுகம்\n3. காற்றாலை மின்சாரம்\n4. பழுப்பு நிலக்கரி",
+      "en": "Match the places with what they are known for.\n(a) Muppandal\n(b) Neyveli\n(c) Thoothukudi\n(d) Ennore\n1. Salt production\n2. Kamarajar Port\n3. Wind power\n4. Lignite"
+     },
+     "o": [
+      {
+       "ta": "(a) 4, (b) 3, (c) 1, (d) 2"
+      },
+      {
+       "ta": "(a) 3, (b) 4, (c) 2, (d) 1"
+      },
+      {
+       "ta": "(a) 3, (b) 4, (c) 1, (d) 2"
+      },
+      {
+       "ta": "(a) 1, (b) 4, (c) 3, (d) 2"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "முப்பந்தல் (கன்னியாகுமரி) – காற்றாலை; நெய்வேலி – பழுப்பு நிலக்கரி; தூத்துக்குடி – உப்பு; எண்ணூர் – காமராஜர் துறைமுகம்.",
+      "en": "Muppandal (Kanniyakumari) – wind power; Neyveli – lignite; Thoothukudi – salt; Ennore – Kamarajar Port."
+     }
+    },
+    {
+     "id": "d040-daily-p029",
+     "subject": "gs",
+     "q": {
+      "ta": "வளர்ச்சி நிர்வாகம், மின்னாளுகை குறித்த தவறான கூற்று எது?",
+      "en": "Which statement about development administration and e-governance is wrong?"
+     },
+     "o": [
+      {
+       "ta": "'வளர்ச்சி நிர்வாகம்' என்ற சொல்லை 1955-இல் யு.எல். கோஸ்வாமி பயன்படுத்தினார்",
+       "en": "U.L. Goswami used the term 'development administration' in 1955"
+      },
+      {
+       "ta": "சேவை உரிமைச் சட்டத்தை முதலில் இயற்றிய மாநிலம் மத்தியப் பிரதேசம்",
+       "en": "Madhya Pradesh was the first state to enact a right to services law"
+      },
+      {
+       "ta": "குடிமக்கள் சாசனம் 1991-இல் இங்கிலாந்தில் தொடங்கியது",
+       "en": "The Citizen's Charter began in the United Kingdom in 1991"
+      },
+      {
+       "ta": "இ-க்ராந்தி 27 இயக்கத் திட்டங்களுடன் 2006-இல் தொடங்கியது",
+       "en": "e-Kranti began in 2006 with 27 mission mode projects"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "2006-இல் 27 திட்டங்களுடன் தொடங்கியது தேசிய மின்னாளுகைத் திட்டம் (NeGP); இ-க்ராந்தி 2015, 44 திட்டங்கள்.",
+      "en": "It was the National e-Governance Plan (NeGP) that began in 2006 with 27 projects; e-Kranti is 2015, with 44 projects."
+     }
+    },
+    {
+     "id": "d040-daily-p030",
+     "subject": "gs",
+     "q": {
+      "ta": "காலவரிசைப்படுத்துக.\n1. நெய்வேலி பழுப்பு நிலக்கரி நிறுவனம்\n2. காமராஜர் துறைமுகம் (எண்ணூர்)\n3. மேட்டூர் அணை\n4. தூத்துக்குடி பெருந்துறைமுகமாக அறிவிப்பு",
+      "en": "Arrange in chronological order.\n1. Neyveli Lignite Corporation\n2. Kamarajar Port (Ennore)\n3. Mettur Dam\n4. Thoothukudi declared a major port"
+     },
+     "o": [
+      {
+       "ta": "3, 1, 4, 2"
+      },
+      {
+       "ta": "3, 4, 1, 2"
+      },
+      {
+       "ta": "1, 3, 4, 2"
+      },
+      {
+       "ta": "3, 1, 2, 4"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "மேட்டூர் 1934 → NLC 1956 → தூத்துக்குடி 1974 → காமராஜர் துறைமுகம் 2001.",
+      "en": "Mettur 1934 → NLC 1956 → Thoothukudi 1974 → Kamarajar Port 2001."
+     }
     }
    ]
   }
