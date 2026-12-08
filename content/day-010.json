@@ -2053,6 +2053,145 @@
       "ta": "மீ.சி.ம. = 2³ × 3³ = 216 விநாடி = 3 நிமிடம் 36 விநாடி. 2 நிமிடம் 16 விநாடி என்பது 216-ஐ 2:16 எனத் தவறாகப் படித்தது.",
       "en": "LCM = 2³ × 3³ = 216 seconds = 3 minutes 36 seconds. 8:02:16 misreads 216 as 2:16."
      }
+    },
+    {
+     "id": "d010-daily-p024",
+     "subject": "apt",
+     "q": {
+      "ta": "இரண்டு எண்களின் பெருக்கற்பலன் 3,150; அவற்றின் மீ.பொ.வ 15. அவற்றின் மீ.சி.ம",
+      "en": "The product of two numbers is 3,150 and their HCF is 15. Their LCM is"
+     },
+     "o": [
+      {
+       "ta": "105"
+      },
+      {
+       "ta": "225"
+      },
+      {
+       "ta": "420"
+      },
+      {
+       "ta": "210"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "மீ.சி.ம = பெருக்கற்பலன் ÷ மீ.பொ.வ = 3,150 ÷ 15 = 210.",
+      "en": "LCM = product ÷ HCF = 3,150 ÷ 15 = 210."
+     }
+    },
+    {
+     "id": "d010-daily-p025",
+     "subject": "apt",
+     "q": {
+      "ta": "12, 16, 18 ஆகியவற்றால் வகுக்கும்போது முறையே 7, 11, 13 மீதி தரும் மிகச் சிறிய எண்",
+      "en": "The least number which, when divided by 12, 16 and 18, leaves remainders 7, 11 and 13 respectively is"
+     },
+     "o": [
+      {
+       "ta": "144"
+      },
+      {
+       "ta": "139"
+      },
+      {
+       "ta": "151"
+      },
+      {
+       "ta": "149"
+      }
+     ],
+     "a": 1,
+     "x": {
+      "ta": "12 − 7 = 16 − 11 = 18 − 13 = 5; எனவே மீ.சி.ம − 5 = 144 − 5 = 139.",
+      "en": "12 − 7 = 16 − 11 = 18 − 13 = 5, so LCM − 5 = 144 − 5 = 139."
+     }
+    },
+    {
+     "id": "d010-daily-p026",
+     "subject": "apt",
+     "q": {
+      "ta": "15, 18, 25 ஆகியவற்றால் மீதியின்றி வகுபடும் மிகப் பெரிய நான்கு இலக்க எண்",
+      "en": "The greatest four-digit number exactly divisible by 15, 18 and 25 is"
+     },
+     "o": [
+      {
+       "ta": "9990"
+      },
+      {
+       "ta": "9450"
+      },
+      {
+       "ta": "9950"
+      },
+      {
+       "ta": "9900"
+      }
+     ],
+     "a": 3,
+     "x": {
+      "ta": "மீ.சி.ம 450; 9999 ÷ 450 மீதி 99; 9999 − 99 = 9900.",
+      "en": "The LCM is 450; 9999 ÷ 450 leaves 99; 9999 − 99 = 9900."
+     }
+    },
+    {
+     "id": "d010-daily-p027",
+     "subject": "apt",
+     "q": {
+      "ta": "இரண்டு எண்களின் விகிதம் 3 : 4; அவற்றின் மீ.சி.ம 84. பெரிய எண்",
+      "en": "Two numbers are in the ratio 3 : 4 and their LCM is 84. The larger number is"
+     },
+     "o": [
+      {
+       "ta": "36"
+      },
+      {
+       "ta": "21"
+      },
+      {
+       "ta": "28"
+      },
+      {
+       "ta": "12"
+      }
+     ],
+     "a": 2,
+     "x": {
+      "ta": "3k, 4k-இன் மீ.சி.ம 12k = 84 ⇒ k = 7; பெரிய எண் 4 × 7 = 28.",
+      "en": "The LCM of 3k and 4k is 12k = 84 ⇒ k = 7; the larger is 4 × 7 = 28."
+     }
+    },
+    {
+     "id": "d010-daily-p028",
+     "subject": "apt",
+     "q": {
+      "ta": "மூவர் ஒரு வட்டப் பாதையை முறையே 40, 50, 60 விநாடிகளில் சுற்றி வருகின்றனர். ஒரே இடத்திலிருந்து ஒரே நேரத்தில், ஒரே திசையில் புறப்பட்டால், அனைவரும் மீண்டும் தொடக்க இடத்தில் சேரும் நேரம்",
+      "en": "Three people go round a circular track in 40, 50 and 60 seconds. If they start together from the same place in the same direction, they will next be together at the starting point after"
+     },
+     "o": [
+      {
+       "ta": "10 நிமிடம்",
+       "en": "10 minutes"
+      },
+      {
+       "ta": "5 நிமிடம்",
+       "en": "5 minutes"
+      },
+      {
+       "ta": "6 நிமிடம்",
+       "en": "6 minutes"
+      },
+      {
+       "ta": "12 நிமிடம்",
+       "en": "12 minutes"
+      }
+     ],
+     "a": 0,
+     "x": {
+      "ta": "மீ.சி.ம (40, 50, 60) = 600 விநாடி = 10 நிமிடம்.",
+      "en": "LCM of 40, 50 and 60 = 600 seconds = 10 minutes."
+     }
     }
    ]
   }
