@@ -520,6 +520,14 @@
     "ta": "திருப்புதல் நாள் 1: முழு மாதிரித் தேர்வு",
     "en": "Revision day 1: full mock test"
    }
+  },
+  {
+   "n": 66,
+   "file": "day-066.json",
+   "title": {
+    "ta": "திருப்புதல் நாள் 2: முழு மாதிரித் தேர்வு",
+    "en": "Revision day 2: full mock test"
+   }
   }
  ]
 }
