@@ -528,6 +528,14 @@
     "ta": "திருப்புதல் நாள் 2: முழு மாதிரித் தேர்வு",
     "en": "Revision day 2: full mock test"
    }
+  },
+  {
+   "n": 67,
+   "file": "day-067.json",
+   "title": {
+    "ta": "திருப்புதல் நாள் 3: முழு மாதிரித் தேர்வு",
+    "en": "Revision day 3: full mock test"
+   }
   }
  ]
 }
