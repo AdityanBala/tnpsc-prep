@@ -757,25 +757,25 @@
      "id": "d056-daily-029",
      "subject": "tamil",
      "q": {
-      "ta": "பொருந்தாச் சொல்லைக் கண்டறிக."
+      "ta": "'நெருப்பு' என்னும் பொருள் தராத சொல் எது?"
      },
      "o": [
       {
-       "ta": "குயில்"
+       "ta": "தழல்"
       },
       {
-       "ta": "முதலை"
+       "ta": "கழல்"
       },
       {
-       "ta": "மயில்"
+       "ta": "அனல்"
       },
       {
-       "ta": "கிளி"
+       "ta": "கனல்"
       }
      ],
      "a": 1,
      "x": {
-      "ta": "குயில், மயில், கிளி மூன்றும் பறவைகள்; முதலை ஊர்வன."
+      "ta": "கழல் – பாதம் (அடி, தாள், பதம் போல). தழல், அனல், கனல் மூன்றும் நெருப்பைக் குறிக்கும். 'கழல்', 'தழல்' ஒலியில் மட்டுமே ஒத்தவை."
      }
     },
     {
@@ -1357,25 +1357,25 @@
      "id": "d056-daily-053",
      "subject": "tamil",
      "q": {
-      "ta": "பொருத்தமான நிறுத்தற்குறியைத் தேர்க: 'எவ்வளவு அழகான மயில்__'"
+      "ta": "கூற்று: 'நாளை தேர்வு நடக்கிறது' என்பது கால வழுவமைதி.\nகாரணம்: உவப்பு மிகுதியால் எதிர்காலம் நிகழ்காலமாகக் கூறப்பட்டது."
      },
      "o": [
       {
-       "ta": "?"
+       "ta": "கூற்று, காரணம் இரண்டும் சரி"
       },
       {
-       "ta": "!"
+       "ta": "கூற்று சரி, காரணம் தவறு"
       },
       {
-       "ta": ";"
+       "ta": "கூற்று தவறு, காரணம் சரி"
       },
       {
-       "ta": ","
+       "ta": "கூற்று, காரணம் இரண்டும் தவறு"
       }
      ],
      "a": 1,
      "x": {
-      "ta": "வியப்பை உணர்த்தும் தொடரின் இறுதியில் வியப்புக்குறி (!) இடப்படும்."
+      "ta": "கூற்று சரி: எதிர்காலச் செயல் நிகழ்காலமாகச் சொல்லப்பட்டது. காரணம் தவறு: நடப்பது உறுதி என்பதால்தான் அவ்வாறு கூறப்படுகிறது; உவப்பு திணை வழுவமைதிக்கும், அன்பு பால் வழுவமைதிக்கும் உரிய காரணங்கள்."
      }
     },
     {
@@ -3047,31 +3047,31 @@
      "id": "d056-daily-117",
      "subject": "gs",
      "q": {
-      "ta": "DDT-யின் வேதிப்பெயர் என்ன?",
-      "en": "What is the chemical name of DDT?"
+      "ta": "நோய்களையும் அவற்றை உண்டாக்கும் / பரப்பும் உயிரிகளையும் பற்றிய சரியான இணைகள் எவை?\n(i) காசநோய் – பாக்டீரியா\n(ii) மலேரியா – புரோட்டோசோவா\n(iii) பன்றிக் காய்ச்சல் – வைரஸ்\n(iv) யானைக்கால் நோய் – கியூலக்ஸ் கொசு",
+      "en": "Which of these pairs of a disease and the organism that causes or spreads it are correct?\n(i) Tuberculosis – bacterium\n(ii) Malaria – protozoan\n(iii) Swine flu – virus\n(iv) Filariasis – Culex mosquito"
      },
      "o": [
       {
-       "ta": "டைகுளோரோ டைபீனைல் டிரைகுளோரோ ஈத்தேன்",
-       "en": "Dichloro diphenyl trichloro ethane"
+       "ta": "நான்கும்",
+       "en": "All four"
       },
       {
-       "ta": "டைகுளோரோ டைபீனைல் டிரைபுரோமோ ஈத்தேன்",
-       "en": "Dichloro diphenyl tribromo ethane"
+       "ta": "(i), (ii), (iii) மட்டும்",
+       "en": "(i), (ii) and (iii) only"
       },
       {
-       "ta": "டைபீனைல் டைகுளோரோ டிரைகுளோரோ ஈத்தேன்",
-       "en": "Diphenyl dichloro trichloro ethane"
+       "ta": "(i), (iii) மட்டும்",
+       "en": "(i) and (iii) only"
       },
       {
-       "ta": "டைபீனைல் டைபுரோமோ டிரைகுளோரோ ஈத்தேன்",
-       "en": "Diphenyl dibromo trichloro ethane"
+       "ta": "(ii), (iii), (iv) மட்டும்",
+       "en": "(ii), (iii) and (iv) only"
       }
      ],
      "a": 0,
      "x": {
-      "ta": "TNPSC குரூப் 4, 2016. DDT – டைகுளோரோ டைபீனைல் டிரைகுளோரோ ஈத்தேன்; பூச்சிக்கொல்லி.",
-      "en": "TNPSC Group 4, 2016. DDT is dichloro diphenyl trichloroethane, an insecticide."
+      "ta": "நான்கும் சரி (நாள் 52): காசநோய் பாக்டீரியா (BCG தடுப்பூசி); மலேரியா புரோட்டோசோவா (பெண் அனாபிலிஸ் பரப்பும்); பன்றிக் காய்ச்சல் வைரஸ்; யானைக்கால் நோயைப் பரப்புவது கியூலக்ஸ்.",
+      "en": "All four are correct (day 52): TB is bacterial (BCG vaccine); malaria is a protozoan disease (spread by the female Anopheles); swine flu is viral; Culex spreads filariasis."
      }
     },
     {
@@ -4583,31 +4583,31 @@
      "id": "d056-daily-169",
      "subject": "gs",
      "q": {
-      "ta": "உலக காடுகள் தினம் கொண்டாடப்படும் நாள் எது?",
-      "en": "World Forest Day is celebrated on"
+      "ta": "கூற்று (A): கிழக்குத் தொடர்ச்சி மலை ஒரு தொடர்ச்சியற்ற மலைத்தொடர்.\nகாரணம் (R): மகாநதி, கோதாவரி, கிருஷ்ணா, காவிரி போன்ற ஆறுகள் அதனை ஊடறுத்து வங்கக் கடலில் கலக்கின்றன.",
+      "en": "Assertion (A): The Eastern Ghats are a broken range.\nReason (R): Rivers such as the Mahanadi, Godavari, Krishna and Kaveri cut through them to reach the Bay of Bengal."
      },
      "o": [
       {
-       "ta": "மார்ச் 8",
-       "en": "March 8"
+       "ta": "கூற்று சரி, காரணம் தவறு",
+       "en": "A is true, but R is false"
       },
       {
-       "ta": "மார்ச் 21",
-       "en": "March 21"
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; காரணம் கூற்றை விளக்குகிறது",
+       "en": "Both A and R are true, and R explains A"
       },
       {
-       "ta": "மார்ச் 22",
-       "en": "March 22"
+       "ta": "கூற்று, காரணம் இரண்டும் சரி; ஆனால் காரணம் கூற்றை விளக்கவில்லை",
+       "en": "Both A and R are true, but R does not explain A"
       },
       {
-       "ta": "மார்ச் 23",
-       "en": "March 23"
+       "ta": "கூற்று தவறு, காரணம் சரி",
+       "en": "A is false, but R is true"
       }
      ],
      "a": 1,
      "x": {
-      "ta": "TNPSC குரூப் 4, 2018. மார்ச் 21 – உலகக் காடுகள் தினம்; மார்ச் 22 – உலக நீர் தினம்; மார்ச் 23 – உலக வானிலை தினம்.",
-      "en": "TNPSC Group 4, 2018. 21 March World Forest Day, 22 March World Water Day, 23 March World Meteorological Day."
+      "ta": "இரண்டும் சரி (நாள் 53). 'தொடர்ச்சியற்றது, ஏனெனில் ஆறுகள் ஊடறுக்கின்றன' ⇒ விளக்குகிறது. மேற்குத் தொடர்ச்சி மலை தொடர்ச்சியானது.",
+      "en": "Both are true (day 53). 'Broken, because rivers cut through them' ⇒ R explains A. The Western Ghats are continuous."
      }
     },
     {
@@ -5229,27 +5229,31 @@
      "id": "d056-daily-191",
      "subject": "apt",
      "q": {
-      "ta": "தொடரில் அடுத்த எண்: 2, 6, 12, 20, 30, ?",
-      "en": "Next number in the series: 2, 6, 12, 20, 30, ?"
+      "ta": "கூற்றுகள்: எல்லாப் பேனாக்களும் கருவிகள். எந்தக் கருவியும் பொம்மை அல்ல.\nமுடிவுகள்: I. எந்தப் பேனாவும் பொம்மை அல்ல. II. சில கருவிகள் பேனாக்கள்.",
+      "en": "Statements: All pens are tools. No tool is a toy.\nConclusions: I. No pen is a toy. II. Some tools are pens."
      },
      "o": [
       {
-       "ta": "40"
+       "ta": "I மட்டும் பொருந்தும்",
+       "en": "Only I follows"
       },
       {
-       "ta": "36"
+       "ta": "II மட்டும் பொருந்தும்",
+       "en": "Only II follows"
       },
       {
-       "ta": "44"
+       "ta": "இரண்டும் பொருந்தாது",
+       "en": "Neither follows"
       },
       {
-       "ta": "42"
+       "ta": "இரண்டும் பொருந்தும்",
+       "en": "Both follow"
       }
      ],
      "a": 3,
      "x": {
-      "ta": "வேறுபாடுகள் 4, 6, 8, 10, 12: 30 + 12 = 42 (அல்லது n × (n + 1)).",
-      "en": "Differences 4, 6, 8, 10, 12: 30 + 12 = 42 (or n × (n + 1))."
+      "ta": "பேனாக்கள் அனைத்தும் கருவிகளுக்குள்; கருவிகளுக்கும் பொம்மைகளுக்கும் பொதுவில்லை ⇒ I உறுதி. 'எல்லாப் பேனாக்களும் கருவிகள்' ⇒ 'சில கருவிகள் பேனாக்கள்' ⇒ II உறுதி.",
+      "en": "All pens lie inside tools, and tools and toys share nothing ⇒ I is certain. 'All pens are tools' ⇒ 'some tools are pens' ⇒ II is certain."
      }
     },
     {
